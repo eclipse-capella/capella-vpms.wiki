@@ -1,3 +1,7 @@
+## Downloads
+
+https://github.com/eclipse/capella-vpms/releases
+
 ## Documentation
 
 [Introduction](https://github.com/eclipse/capella-vpms/blob/master/plugins/org.polarsys.capella.vp.ms.doc/html/introduction.mediawiki)
